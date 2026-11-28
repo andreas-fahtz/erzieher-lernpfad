@@ -64,4 +64,19 @@ var EL_VIDEOS = {
       links[j].lastChild.appendChild(s);
     }
   }
+  /* 3) Buch-Karte in den Angebotskasten der Folgenseiten (ergänzt 28.11.2026) */
+  var promo = document.querySelector(".promo");
+  if (promo && !promo.querySelector(".buchkarte")) {
+    var vb = document.querySelector(".vid[data-e]");
+    var nr = vb ? vb.getAttribute("data-e") : "";
+    var a = document.createElement("a");
+    a.className = "buchkarte";
+    a.href = "https://www.amazon.de/dp/B0HS2J144D";
+    a.target = "_blank"; a.rel = "noopener";
+    a.innerHTML = '<span class="tag">Taschenbuch</span><b>Buch „Erzieherprüfung kompakt“</b>' +
+      (nr ? 'Dieses Thema (' + esc(nr) + ') und alle anderen Prüfungsthemen' : 'Alle Prüfungsthemen') +
+      ' zum Nachlesen – mit QR-Code zu jedem Lernvideo.<span class="m">Bei Amazon ansehen →</span>';
+    var erst = promo.querySelector("a.p1");
+    if (erst && erst.nextSibling) promo.insertBefore(a, erst.nextSibling); else promo.appendChild(a);
+  }
 })();
