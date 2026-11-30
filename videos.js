@@ -30,7 +30,15 @@ var EL_VIDEOS = {
   "E-79": "", "E-80": "", "E-81": "vj3F9FHaNf8", "E-82": "", "E-83": "wOFzSA_gxuM", "E-84": "L1u8Ma-_rgo",
   "E-85": "", "E-86": "", "E-87": "", "E-88": "sMmEclRsthQ", "E-89": "60PVK79BW-c", "E-90": "",
   "E-91": "", "E-92": "", "E-93": "", "E-94": "", "E-95": "", "E-96": "",
-  "E-97": "", "E-98": "", "E-99": ""
+  "E-97": "", "E-98": "", "E-99": "",
+  /* Neue Sätze (Shorts, täglich 19 Uhr ab 01.12.2026) */
+  "SM-01": "", "SM-02": "", "SM-03": "", "SM-04": "", "SM-05": "", "SM-06": "",
+  "SM-07": "", "SM-08": "", "SM-09": "", "SM-10": "", "SM-11": "", "SM-12": "",
+  "SM-13": "", "SM-14": "", "SM-15": "", "SM-16": "", "SM-17": "", "SM-18": "",
+  "SM-19": "", "SM-20": "", "SM-21": "", "SM-22": "", "SM-23": "", "SM-24": "",
+  "SM-25": "", "SM-26": "", "SM-27": "", "SM-28": "", "SM-29": "", "SM-30": "",
+  "FL-01": "", "FL-02": "", "FL-03": "", "FL-04": "", "FL-05": "", "FL-06": "",
+  "FL-07": ""
 };
 
 /* ==================== Ab hier nichts ändern ==================== */
@@ -78,5 +86,13 @@ var EL_VIDEOS = {
       ' zum Nachlesen – mit QR-Code zu jedem Lernvideo.<span class="m">Bei Amazon ansehen →</span>';
     var erst = promo.querySelector("a.p1");
     if (erst && erst.nextSibling) promo.insertBefore(a, erst.nextSibling); else promo.appendChild(a);
+  }
+  /* 4) Hinweis „Neue Sätze“ in den Angebotskasten der Folgenseiten (ergänzt 30.11.2026) */
+  if (promo && !document.querySelector(".ns-grid") && !promo.querySelector(".nskarte")) {
+    var n = document.createElement("a");
+    n.className = "nskarte";
+    n.href = "neue-saetze.html";
+    n.innerHTML = '<span class="tag gruen">Neu</span><b>Neue Sätze für Kita und Elternarbeit</b>Kurze Videos: Was Kinder in gut gemeinten Sätzen hören – und was wir stattdessen sagen können.<span class="m">Zu den Sätzen →</span>';
+    promo.appendChild(n);
   }
 })();
