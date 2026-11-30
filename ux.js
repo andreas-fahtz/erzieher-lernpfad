@@ -141,15 +141,34 @@
   var grid = document.querySelector(".ns-grid");
   if (grid) {
     var karten = grid.querySelectorAll(".ns-karte");
+    /* Fine & Lumi kennzeichnen und Filter Alle / Neue Sätze / Fine & Lumi */
+    var nSM = 0, nFL = 0;
+    for (var f0 = 0; f0 < karten.length; f0++) {
+      if (/^fl-/.test(karten[f0].id)) { nFL++; karten[f0].classList.add("fl"); }
+      else nSM++;
+    }
+    var fbox = el("div", "ns-filter"); fbox.setAttribute("role", "group"); fbox.setAttribute("aria-label", "Videos filtern");
+    var modus = "alle";
+    [["alle", "Alle (" + karten.length + ")"], ["sm", "Neue Sätze (" + nSM + ")"], ["fl", "Fine & Lumi (" + nFL + ")"]].forEach(function (o) {
+      var fb = el("button", null, esc(o[1])); fb.type = "button"; fb.dataset.m = o[0]; fb.setAttribute("aria-pressed", o[0] === "alle" ? "true" : "false");
+      fb.addEventListener("click", function () { modus = o[0]; var bs = fbox.querySelectorAll("button"); for (var q = 0; q < bs.length; q++) bs[q].setAttribute("aria-pressed", bs[q] === fb ? "true" : "false"); anwenden(); });
+      fbox.appendChild(fb);
+    });
+    grid.parentNode.insertBefore(fbox, grid);
     var s2 = el("div", "suche");
     s2.innerHTML = '<label class="sr" for="satz-suche">Sätze durchsuchen</label><input id="satz-suche" type="search" placeholder="Satz suchen, z. B. weinen, Geschwister, Wut …" autocomplete="off"><p class="treffer" aria-live="polite"></p>';
     grid.parentNode.insertBefore(s2, grid);
     var i2 = s2.querySelector("input"), t2 = s2.querySelector(".treffer");
-    i2.addEventListener("input", function () {
+    function anwenden() {
       var q = i2.value.trim().toLowerCase(), n2 = 0;
-      for (var a = 0; a < karten.length; a++) { var p = !q || karten[a].textContent.toLowerCase().indexOf(q) >= 0; karten[a].style.display = p ? "" : "none"; if (p) n2++; }
+      for (var a = 0; a < karten.length; a++) {
+        var istFL = karten[a].classList.contains("fl");
+        var p = (!q || karten[a].textContent.toLowerCase().indexOf(q) >= 0) && (modus === "alle" || (modus === "fl") === istFL);
+        karten[a].style.display = p ? "" : "none"; if (p) n2++;
+      }
       t2.textContent = q ? (n2 ? n2 + " Sätze gefunden" : "Kein Satz gefunden.") : "";
-    });
+    }
+    i2.addEventListener("input", anwenden);
     for (var z = 0; z < karten.length; z++) (function (k) {
       var b = el("button", "teilen", "Link teilen"); b.type = "button";
       b.addEventListener("click", function () {
