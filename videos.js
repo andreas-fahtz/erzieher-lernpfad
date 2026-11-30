@@ -96,5 +96,5 @@ var EL_VIDEOS = {
     promo.appendChild(n);
   }
   /* 5) Komfortfunktionen nachladen (Menü, Fortschritt, Suche – ergänzt 30.11.2026) */
-  var u = document.createElement("script"); u.src = "ux.js?v=2"; u.defer = true; document.body.appendChild(u);
+  var u = document.createElement("script"); u.src = "ux.js?v=3"; u.defer = true; document.body.appendChild(u);
 })();

@@ -345,3 +345,23 @@ a.karte .mehr{display:inline-block;margin-top:12px;font-family:var(--label);font
 .ns-filter button[aria-pressed=true]{background:var(--petrol);border-color:var(--petrol);color:#fff}
 .ns-karte.fl .ns-tag{background:#fdeee9;color:#b4432e}
 .ns-karte.fl{border-color:#f3c9bd}
+/* Bücher oben + Brücke zu den Videos (Seite Neue Sätze) */
+.buecher-oben{margin:8px 0 18px;text-align:center}
+.buecher-oben h2{margin:0 0 4px}
+.buecher-oben .bogen{padding-top:26px}
+.zu-videos{display:flex;align-items:center;gap:14px;margin:6px 0 30px;padding:16px 18px;border-radius:18px;background:var(--petrol);color:#fff;text-decoration:none;box-shadow:var(--schatten)}
+.zu-videos:hover{background:var(--petrol-m);color:#fff}
+.zu-videos b{display:block;font-family:var(--kopf);font-weight:600;font-size:20px;color:var(--gelb);margin-bottom:2px}
+.zu-videos span{font-size:15px;line-height:1.35}
+.zv-icon{flex:0 0 46px;width:46px;height:46px;border-radius:50%;background:var(--gelb);color:var(--petrol-d);display:flex;align-items:center;justify-content:center;font-size:18px;padding-left:3px}
+.zv-pfeil{margin-left:auto;font-size:26px;font-weight:700;animation:zv-hopp 1.6s ease-in-out infinite}
+@keyframes zv-hopp{0%,100%{transform:translateY(-3px)}50%{transform:translateY(4px)}}
+@media(max-width:640px){
+  .buecher-oben .bogen{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:16px 4px 14px;margin:0 -16px;padding-left:16px;padding-right:16px;-webkit-overflow-scrolling:touch}
+  .buecher-oben .bogen li{flex:0 0 40%;max-width:none;scroll-snap-align:start}
+  .buecher-oben .bogen li:nth-child(n){transform:none}
+  .buecher-oben .bogen li:nth-child(odd){transform:rotate(-2deg)}
+  .buecher-oben .bogen li:nth-child(even){transform:translateY(8px) rotate(2deg)}
+  .zu-videos b{font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){.zv-pfeil{animation:none}}
