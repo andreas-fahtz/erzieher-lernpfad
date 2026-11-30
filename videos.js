@@ -95,4 +95,6 @@ var EL_VIDEOS = {
     n.innerHTML = '<span class="tag gruen">Neu</span><b>Neue Sätze für Kita und Elternarbeit</b>Kurze Videos: Was Kinder in gut gemeinten Sätzen hören – und was wir stattdessen sagen können.<span class="m">Zu den Sätzen →</span>';
     promo.appendChild(n);
   }
+  /* 5) Komfortfunktionen nachladen (Menü, Fortschritt, Suche – ergänzt 30.11.2026) */
+  var u = document.createElement("script"); u.src = "ux.js?v=1"; u.defer = true; document.body.appendChild(u);
 })();

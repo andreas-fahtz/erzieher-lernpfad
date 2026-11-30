@@ -254,3 +254,52 @@ a.karte .mehr{display:inline-block;margin-top:12px;font-family:var(--label);font
 .nl-form .nl-check input{width:20px;height:20px;margin-top:2px;flex:0 0 auto;accent-color:var(--petrol)}
 .nl-form .btn{align-self:flex-start}
 .nl-hp{position:absolute!important;left:-5000px!important;width:1px;height:1px;opacity:0}
+
+/* ===== Komfortfunktionen (ux.js, ergänzt 30.11.2026) ===== */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:target,.ns-karte,[id^="m-"]{scroll-margin-top:84px}
+.menue-knopf{display:none;width:42px;height:42px;border:0;border-radius:12px;background:rgba(255,255,255,.1);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;margin-left:8px}
+.menue-knopf span{display:block;width:20px;height:2px;background:#fff;border-radius:2px;transition:transform .2s,opacity .2s}
+.kopf nav.offen .menue-knopf span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.kopf nav.offen .menue-knopf span:nth-child(2){opacity:0}
+.kopf nav.offen .menue-knopf span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:880px){
+  .menue-knopf{display:flex}
+  .kopf nav.offen a:not(.cta){display:block;position:absolute;left:0;right:0;background:var(--petrol-d);border-radius:0;padding:14px 20px;font-size:17px;border-top:1px solid rgba(255,255,255,.08)}
+  .kopf nav.offen{position:static}
+  .kopf nav.offen a:not(.cta):nth-of-type(1){top:64px}.kopf nav.offen a:not(.cta):nth-of-type(2){top:115px}
+  .kopf nav.offen a:not(.cta):nth-of-type(3){top:166px}.kopf nav.offen a:not(.cta):nth-of-type(4){top:217px}
+  .kopf nav.offen a:not(.cta):nth-of-type(5){top:268px}.kopf nav.offen a:not(.cta):nth-of-type(6){top:319px}
+  .kopf nav.offen a:not(.cta):nth-of-type(7){top:370px}
+}
+.nach-oben{position:fixed;right:16px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--petrol);color:#fff;font-size:22px;font-weight:700;box-shadow:var(--schatten);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .2s,transform .2s;z-index:30}
+.nach-oben.sichtbar{opacity:.92;pointer-events:auto;transform:none}
+.lese-balken{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gelb);z-index:40;transition:width .1s linear}
+.lesezeit{font-family:var(--label);font-size:14.5px;color:var(--mut);margin:6px 0 14px}
+.abhaken{margin:30px 0 4px;padding:18px 20px;border:2px dashed var(--salbei);border-radius:var(--radius);background:var(--salbei-h);text-align:center}
+.abhaken-knopf{font-family:var(--label);font-weight:800;font-size:16.5px;border:0;border-radius:999px;padding:13px 22px;background:var(--gruen);color:#fff;cursor:pointer;width:100%;max-width:420px}
+.abhaken-knopf:hover{background:var(--petrol)}
+.abhaken-knopf.ist{background:#fff;color:var(--gruen);box-shadow:inset 0 0 0 2px var(--gruen)}
+.abhaken-text{margin:10px 0 0;font-size:15px;color:var(--mut)}
+.fortschritt{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin:18px 0 14px;box-shadow:var(--schatten)}
+.f-zeile{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 14px;font-family:var(--label)}
+.f-zeile span{color:var(--mut)}
+.f-balken{height:10px;border-radius:99px;background:var(--salbei-h);margin:10px 0 12px;overflow:hidden}
+.f-balken span{display:block;height:100%;background:linear-gradient(90deg,var(--salbei),var(--gruen));border-radius:99px}
+.weiter-lernen{display:inline-block;font-family:var(--label);font-weight:800;color:var(--petrol-d);background:var(--gelb);padding:10px 16px;border-radius:999px;text-decoration:none;margin-bottom:6px}
+.weiter-lernen:hover{background:#ffc75c}
+.fortschritt small{display:block;color:var(--mut);font-size:12.5px}
+.suche{margin:0 0 18px}
+.suche input[type=search]{width:100%;font:inherit;font-size:16px;padding:13px 16px;border:2px solid var(--line);border-radius:14px;background:#fff;color:var(--ink)}
+.suche input[type=search]:focus{outline:none;border-color:var(--salbei)}
+.nur-video{display:inline-flex;align-items:center;gap:8px;font-family:var(--label);font-size:14.5px;color:var(--mut);margin-top:10px;cursor:pointer}
+.nur-video input{width:18px;height:18px;accent-color:var(--gruen)}
+.treffer{font-family:var(--label);font-size:14px;color:var(--gruen);margin:8px 0 0;min-height:1em}
+.folgen a.erledigt .nr::after{content:" ✓";color:var(--gruen)}
+.folgen a.erledigt>span:last-child{color:var(--mut)}
+.anz.fort{background:var(--gruen) !important;color:#fff !important}
+.ns-karte.ziel{box-shadow:0 0 0 3px var(--gelb),var(--schatten);animation:ziel 1.6s ease-out 1}
+@keyframes ziel{0%{transform:scale(1.02)}100%{transform:none}}
+.teilen{margin-top:12px;font-family:var(--label);font-weight:700;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--petrol);border-radius:999px;padding:8px 14px;cursor:pointer}
+.teilen:hover{border-color:var(--salbei)}
+:focus-visible{outline:3px solid var(--gelb);outline-offset:2px}
