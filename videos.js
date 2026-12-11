@@ -18,7 +18,7 @@ var EL_VIDEOS = {
   "E-07": "", "E-08": "hYzEz7IC_E8", "E-09": "", "E-10": "", "E-11": "ofxCFWDsw60", "E-12": "",
   "E-13": "-SOidVjiCss", "E-14": "AYmnc25x-t4", "E-15": "", "E-16": "", "E-17": "EgwMOSUwQfU", "E-18": "3lK4lndxrGI",
   "E-19": "lkclHbeVbY4", "E-20": "", "E-21": "", "E-22": "todD_fljGTM", "E-23": "", "E-24": "",
-  "E-25": "", "E-26": "hOX1A4ulhBI", "E-27": "fsh7YjYN7Rg", "E-28": "F0jRyBQuCK4", "E-29": "pPMB0Tzg_FE", "E-30": "",
+  "E-25": "", "E-26": "hOX1A4ulhBI", "E-27": "fsh7YjYN7Rg", "E-28": "F0jRyBQuCK4", "E-29": "pPMB0Tzg_FE", "E-30": "FEDpQE1uvaw",
   "E-31": "", "E-32": "PD-N4tFtVdQ", "E-33": "Sqe2VsG0Bn8", "E-34": "acpmu4T08gI", "E-35": "", "E-36": "420LgDiz8og",
   "E-37": "", "E-38": "", "E-39": "sHXomZRv778", "E-40": "", "E-41": "MiL1EP4-trY", "E-42": "vBevtlKxUbo",
   "E-43": "", "E-44": "", "E-45": "", "E-46": "", "E-47": "", "E-48": "oG5f_ljjsQo",
@@ -33,7 +33,7 @@ var EL_VIDEOS = {
   "E-97": "", "E-98": "", "E-99": "",
   /* Neue Sätze (Shorts, täglich 19 Uhr ab 01.12.2026) */
   "SM-01": "m1qEBo44DdA", "SM-02": "61uIzNefAo8", "SM-03": "0RyHv8NRSuM", "SM-04": "3u2HP1K_cV0", "SM-05": "kkfA4LumiuY", "SM-06": "F12I1cIoqv8",
-  "SM-07": "px99UJa29Zs", "SM-08": "", "SM-09": "", "SM-10": "", "SM-11": "", "SM-12": "",
+  "SM-07": "px99UJa29Zs", "SM-08": "AZYyRJ9umsQ", "SM-09": "", "SM-10": "", "SM-11": "", "SM-12": "",
   "SM-13": "", "SM-14": "", "SM-15": "", "SM-16": "", "SM-17": "", "SM-18": "",
   "SM-19": "", "SM-20": "", "SM-21": "", "SM-22": "", "SM-23": "", "SM-24": "",
   "SM-25": "", "SM-26": "", "SM-27": "", "SM-28": "", "SM-29": "", "SM-30": "",
