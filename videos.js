@@ -20,11 +20,11 @@ var EL_VIDEOS = {
   "E-19": "lkclHbeVbY4", "E-20": "r9KCPVCggsw", "E-21": "", "E-22": "todD_fljGTM", "E-23": "oix8SahCdLM", "E-24": "",
   "E-25": "", "E-26": "hOX1A4ulhBI", "E-27": "fsh7YjYN7Rg", "E-28": "F0jRyBQuCK4", "E-29": "pPMB0Tzg_FE", "E-30": "FEDpQE1uvaw",
   "E-31": "", "E-32": "PD-N4tFtVdQ", "E-33": "Sqe2VsG0Bn8", "E-34": "acpmu4T08gI", "E-35": "CP_74Hv6XJ0", "E-36": "420LgDiz8og",
-  "E-37": "", "E-38": "", "E-39": "sHXomZRv778", "E-40": "", "E-41": "MiL1EP4-trY", "E-42": "vBevtlKxUbo",
+  "E-37": "", "E-38": "", "E-39": "sHXomZRv778", "E-40": "LYdBDUvmOQc", "E-41": "MiL1EP4-trY", "E-42": "vBevtlKxUbo",
   "E-43": "", "E-44": "", "E-45": "", "E-46": "VbSz2uvy7fc", "E-47": "", "E-48": "oG5f_ljjsQo",
   "E-49": "", "E-50": "", "E-51": "", "E-52": "", "E-53": "zoBuKDLw-MQ", "E-54": "Tmr1J3WH8xc",
   "E-55": "kiRwisd4yYw", "E-56": "5BarT9-BL4Q", "E-57": "tLTLdiZEik4", "E-58": "", "E-59": "sHezrbjPnJ0", "E-60": "tE6ZMgjbcJ8",
-  "E-61": "", "E-62": "", "E-63": "", "E-64": "", "E-65": "", "E-66": "",
+  "E-61": "", "E-62": "xKmsX8aestQ", "E-63": "", "E-64": "", "E-65": "", "E-66": "",
   "E-67": "", "E-68": "", "E-69": "2NkRPY-p5EU", "E-70": "rc963GggKNI", "E-71": "", "E-72": "",
   "E-73": "", "E-74": "FN1U4kB3YJI", "E-75": "", "E-76": "q1_ZVEqUN_Q", "E-77": "", "E-78": "",
   "E-79": "", "E-80": "", "E-81": "vj3F9FHaNf8", "E-82": "PMHZ_GjIz9E", "E-83": "wOFzSA_gxuM", "E-84": "L1u8Ma-_rgo",
@@ -34,10 +34,10 @@ var EL_VIDEOS = {
   /* Neue Sätze (Shorts, täglich 19 Uhr ab 01.12.2026) */
   "SM-01": "m1qEBo44DdA", "SM-02": "61uIzNefAo8", "SM-03": "0RyHv8NRSuM", "SM-04": "3u2HP1K_cV0", "SM-05": "kkfA4LumiuY", "SM-06": "F12I1cIoqv8",
   "SM-07": "px99UJa29Zs", "SM-08": "AZYyRJ9umsQ", "SM-09": "RVlv3AMgiUE", "SM-10": "w2CFz8JwLnU", "SM-11": "WlV6LAMCE0k", "SM-12": "OUxfzcWOZoY",
-  "SM-13": "b0ZfxqPlYFs", "SM-14": "zGBKRAKyPUo", "SM-15": "", "SM-16": "", "SM-17": "", "SM-18": "",
+  "SM-13": "b0ZfxqPlYFs", "SM-14": "zGBKRAKyPUo", "SM-15": "ulow8E6DDJM", "SM-16": "", "SM-17": "", "SM-18": "",
   "SM-19": "", "SM-20": "", "SM-21": "", "SM-22": "", "SM-23": "", "SM-24": "",
   "SM-25": "", "SM-26": "", "SM-27": "", "SM-28": "", "SM-29": "", "SM-30": "",
-  "FL-01": "R2KJ-94s4iU", "FL-02": "T3C_dDg1Ct4", "FL-03": "FujUKBxbEXQ", "FL-04": "", "FL-05": "", "FL-06": "",
+  "FL-01": "R2KJ-94s4iU", "FL-02": "T3C_dDg1Ct4", "FL-03": "FujUKBxbEXQ", "FL-04": "jRVhgD9CI4c", "FL-05": "", "FL-06": "",
   "FL-07": ""
 };
 
