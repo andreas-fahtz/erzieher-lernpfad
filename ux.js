@@ -16,27 +16,36 @@
   if (nav) {
     var knopf = el("button", "menue-knopf", '<span></span><span></span><span></span>');
     knopf.type = "button"; knopf.setAttribute("aria-label", "Menü öffnen"); knopf.setAttribute("aria-expanded", "false");
-    nav.appendChild(knopf);
+    nav.insertBefore(knopf, nav.firstChild);
     knopf.addEventListener("click", function () {
       var auf = nav.classList.toggle("offen");
       knopf.setAttribute("aria-expanded", auf ? "true" : "false");
       knopf.setAttribute("aria-label", auf ? "Menü schließen" : "Menü öffnen");
     });
-    nav.addEventListener("click", function (e) { if (e.target.tagName === "A") { nav.classList.remove("offen"); knopf.setAttribute("aria-expanded", "false"); } });
+    var zu = function () { nav.classList.remove("offen"); knopf.setAttribute("aria-expanded", "false"); knopf.setAttribute("aria-label", "Menü öffnen"); };
+    nav.addEventListener("click", function (e) { if (e.target.tagName === "A") zu(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && nav.classList.contains("offen")) { zu(); knopf.focus(); } });
+    nav.addEventListener("focusout", function (e) { if (nav.classList.contains("offen") && (!e.relatedTarget || !nav.contains(e.relatedTarget))) zu(); });
   }
 
   /* ---------- 2) Nach-oben-Knopf ---------- */
   var hoch = el("button", "nach-oben", "↑"); hoch.type = "button"; hoch.setAttribute("aria-label", "Nach oben");
   document.body.appendChild(hoch);
   hoch.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
-  window.addEventListener("scroll", function () { hoch.classList.toggle("sichtbar", window.scrollY > 900); }, { passive: true });
+  hoch.tabIndex = -1; hoch.setAttribute("aria-hidden", "true");
+  window.addEventListener("scroll", function () {
+    var an = window.scrollY > 900;
+    if (an !== hoch.classList.contains("sichtbar")) { hoch.classList.toggle("sichtbar", an); hoch.tabIndex = an ? 0 : -1; if (an) hoch.removeAttribute("aria-hidden"); else hoch.setAttribute("aria-hidden", "true"); }
+  }, { passive: true });
 
   /* ---------- 3) Folgenseiten: Lesefortschritt, Lesezeit, Abhaken ---------- */
   var m = location.pathname.match(/e-(\d{3})\.html$/);
   if (m) {
     var code = "E-" + m[1].slice(1);
     var h1 = document.querySelector("main h1");
-    schreib(KEY_LAST, { code: code, url: m[0], titel: h1 ? h1.textContent.replace(/^Folge \d+:\s*/, "") : code, zeit: Date.now() });
+    /* „Zuletzt geöffnet“ erst speichern, wenn du auf der Seite etwas anklickst (z. B. Video, Abhaken, Link) */
+    var merkLetzte = function (ev) { if (ev && ev.target && ev.target.closest && ev.target.closest(".kopf, header")) return; schreib(KEY_LAST, { code: code, url: m[0], titel: h1 ? h1.textContent.replace(/^Folge \d+:\s*/, "") : code, zeit: Date.now() }); document.removeEventListener("click", merkLetzte, true); };
+    document.addEventListener("click", merkLetzte, true);
 
     var balken = el("div", "lese-balken"); document.body.appendChild(balken);
     window.addEventListener("scroll", function () {
@@ -75,7 +84,7 @@
   /* ---------- 4) Startseite: Fortschritt, Weiterlernen, Suche, Video-Filter ---------- */
   var lern = document.getElementById("lernpfad");
   var links = document.querySelectorAll("[data-e-liste]");
-  if (lern && links.length) {
+  if (lern && links.length && !lern.hasAttribute("data-eigen")) { /* neue Startseite (20.12.2026) zeigt den Fortschritt selbst */
     var gesamt = links.length;
     function markiere() {
       var n = 0;
