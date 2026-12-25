@@ -15,7 +15,7 @@
 /* ---------- DATEN: YouTube-ID je Folge ---------- */
 var EL_VIDEOS = {
   "E-01": "", "E-02": "", "E-03": "", "E-04": "JToQnIqGWOE", "E-05": "", "E-06": "hJ-38TPCFcQ",
-  "E-07": "", "E-08": "hYzEz7IC_E8", "E-09": "", "E-10": "2JnY6uaVMps", "E-11": "ofxCFWDsw60", "E-12": "",
+  "E-07": "", "E-08": "hYzEz7IC_E8", "E-09": "g0siMHkyyTQ", "E-10": "2JnY6uaVMps", "E-11": "ofxCFWDsw60", "E-12": "",
   "E-13": "-SOidVjiCss", "E-14": "AYmnc25x-t4", "E-15": "", "E-16": "vQTTnezxJ6Y", "E-17": "EgwMOSUwQfU", "E-18": "3lK4lndxrGI",
   "E-19": "lkclHbeVbY4", "E-20": "r9KCPVCggsw", "E-21": "", "E-22": "todD_fljGTM", "E-23": "oix8SahCdLM", "E-24": "",
   "E-25": "", "E-26": "hOX1A4ulhBI", "E-27": "fsh7YjYN7Rg", "E-28": "F0jRyBQuCK4", "E-29": "pPMB0Tzg_FE", "E-30": "FEDpQE1uvaw",
@@ -35,7 +35,7 @@ var EL_VIDEOS = {
   "SM-01": "m1qEBo44DdA", "SM-02": "61uIzNefAo8", "SM-03": "0RyHv8NRSuM", "SM-04": "3u2HP1K_cV0", "SM-05": "kkfA4LumiuY", "SM-06": "F12I1cIoqv8",
   "SM-07": "px99UJa29Zs", "SM-08": "AZYyRJ9umsQ", "SM-09": "RVlv3AMgiUE", "SM-10": "w2CFz8JwLnU", "SM-11": "WlV6LAMCE0k", "SM-12": "OUxfzcWOZoY",
   "SM-13": "b0ZfxqPlYFs", "SM-14": "zGBKRAKyPUo", "SM-15": "ulow8E6DDJM", "SM-16": "pCEAkauM2LE", "SM-17": "9WDI8aLcjNU", "SM-18": "h4BysRCcnIs",
-  "SM-19": "btW8qHfUdtM", "SM-20": "", "SM-21": "", "SM-22": "", "SM-23": "", "SM-24": "",
+  "SM-19": "btW8qHfUdtM", "SM-20": "hW-I8Pb4U5E", "SM-21": "", "SM-22": "", "SM-23": "", "SM-24": "",
   "SM-25": "", "SM-26": "", "SM-27": "", "SM-28": "", "SM-29": "", "SM-30": "",
   "FL-01": "R2KJ-94s4iU", "FL-02": "T3C_dDg1Ct4", "FL-03": "FujUKBxbEXQ", "FL-04": "jRVhgD9CI4c", "FL-05": "iJIWCdynEIk", "FL-06": "",
   "FL-07": ""
